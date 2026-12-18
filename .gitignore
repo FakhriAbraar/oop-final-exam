@@ -1,0 +1,22 @@
+# Compiled Java files
+out/
+bin/
+*.class
+*.jar
+!lib/.gitkeep
+
+# Runtime database files and logs
+data/
+*.db
+*.log
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Environment and secrets
+.env
+*.secret
